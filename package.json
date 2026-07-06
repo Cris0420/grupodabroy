@@ -1,0 +1,25 @@
+{
+  "name": "grupo-dabroy-motos-gt",
+  "version": "4.0.0",
+  "description": "ERP/PWA offline para talleres de motos en Guatemala",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy": "firebase deploy",
+    "deploy:hosting": "firebase deploy --only hosting",
+    "deploy:rules": "firebase deploy --only firestore:rules,storage"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "firebase": "^12.0.0",
+    "idb": "^8.0.0",
+    "localforage": "^1.10.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
